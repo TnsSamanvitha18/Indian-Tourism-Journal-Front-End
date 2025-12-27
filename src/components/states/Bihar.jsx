@@ -76,7 +76,7 @@ function Bihar() {
           location="A whole wheat flatbread stuffed with sattu (roasted gram flour) and spices, often served with pickles and curd."
         />
         <Hover1
-          imageSrc="https://www.archanaskitchen.com//images/archanaskitchen/1-Author/Uma_Raghuraman/bihari_dal_pitha_recipe_traditional_bihari_delicacy.jpg"
+          imageSrc="https://www.bigbasket.com/media/uploads/recipe/w-l/4550_2_1.jpg"
           title="Dal Pitha"
           location="Steamed rice cakes filled with a spiced lentil mixture, typically enjoyed with chutney or curry."
         />

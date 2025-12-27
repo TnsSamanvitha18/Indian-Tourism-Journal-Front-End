@@ -19,7 +19,7 @@ function AndhraPradesh()
                 locateUrl= "https://www.google.com/maps/place/Araku+Valley,+Andhra+Pradesh/@18.3211373,82.8664796,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3a4a4c298a218d:0x2b8de4f914b5f996!8m2!3d18.3222221!4d82.8801765!16zL20vMDdxa2Zi?entry=ttu&g_ep=EgoyMDI0MDgyMy4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover
-                imageSrc="https://www.dailypioneer.com/uploads/2022/story/images/big/no-ambiguity--amaravati-is-the-andhra-capital-2022-01-01.jpg"
+                imageSrc="https://newsarenaindia.com/_next/image?url=https%3A%2F%2Fimages.newsarenaindia.com%2F%2Fjpegoptimizer_amarati-new55naijpg_1766586011009.jpg&w=1920&q=75"
                 title="Amaravati"
                 location="Guntur"
                 bookUrl="https://www.trivago.in/en-IN/srl/hotel-amaravati-amravati?search=100-4927470;dr-20240907-20240908"
@@ -79,7 +79,7 @@ function AndhraPradesh()
                 It also increases appetite since it is high in vitamin C."
                 />
                 <Hover1
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPqHj6wzCPPq9Iquk15Uu8jMKRIUL4AOX_0g&s"
+                imageSrc="https://res.cloudinary.com/roundglass/image/upload/v1753187552/rg/collective/media/rg-food-in-upma-mla-pesarattu-rakesh-raghunathan-may2022-001-16x9-1753187551759.jpg"
                 title="Pesarattu Upma"
                 location="Pesarattu Upma is a protein packed healthy breakfast made using whole green gram and spices.
                 It is one of the most commonly eaten Breakfasts."

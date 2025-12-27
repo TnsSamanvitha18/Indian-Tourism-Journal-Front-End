@@ -68,7 +68,7 @@ function Uttarakhand()
             <h1 className='sideheadings'>Cuisine</h1>
             <div className='Cuisine'>
                 <Hover1
-                imageSrc="https://www.archanaskitchen.com/images/archanaskitchen/0-Archanas-Kitchen-Recipes/2017/10-oct/Uttaranchal_Style_Garwhali_Kafuli_Recipe_Spinach_Curry-9378.jpg"
+                imageSrc="https://th.bing.com/th/id/OIP.t2myRiJGJpIulr86ctUEtwHaE8?w=274&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Kafuli"
                 location="A thick, green curry made with spinach and fenugreek leaves, often enjoyed with steamed rice."
                 />
@@ -106,7 +106,7 @@ function Uttarakhand()
                 locateUrl="https://www.google.com/maps/place/Nanda+Devi+National+Park/@30.6587637,79.8360739,17z/data=!3m1!4b1!4m6!3m5!1s0x39a7af65d017b76b:0xf18b856ca6555a38!8m2!3d30.6587637!4d79.8386542!16zL20vMGJrbWxu?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://ihplb.b-cdn.net/wp-content/uploads/2016/04/Valley-of-Flowers-National-Park-750x430.jpg"
+                imageSrc="https://th.bing.com/th/id/OIP.Bee_xjZN0vS8Sapo5v3kpgHaDy?w=334&h=178&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Valley of Flowers National Park"
                 locateUrl="https://www.google.com/maps/place/Valley+of+Flowers+National+Park/@30.7274861,79.6047588,17z/data=!3m1!4b1!4m6!3m5!1s0x39a791153bd771ef:0x1f42050f9b6c125f!8m2!3d30.7274861!4d79.6073391!16zL20vMDNkMHg4?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

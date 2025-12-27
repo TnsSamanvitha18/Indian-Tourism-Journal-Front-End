@@ -11,7 +11,7 @@ function Lakshadweep() {
         <h1 className='sideheadings'>Places To Visit</h1>
         <div className='Places'>
             <Hover
-            imageSrc="https://dr7f10k1l6bnm.cloudfront.net/wp-content/uploads/2024/04/minicoy-atoll-resort-min.jpg"
+            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrhXvmsCpiBvxDUHBbIAkiQvtDugflTGTK9A&s"
             title="Minicoy Island"
             location="Minicoy"
             bookUrl="https://www.trivago.in/en-IN/lm/hotels-minicoy-india?search=200-64979;dr-20241008-20241009"
@@ -71,7 +71,7 @@ function Lakshadweep() {
             location="Fresh fish and seafood cooked in coconut milk and local spices, showcasing the region’s coastal flavors."
             />
             <Hover1
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS3NdGuV1Hefg_SS_09VAIMQfaz4hjaHGVgg&s"
+            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjPKoSPDbZFKMBohmTjc6CozGYBzF3VKPRpw&s"
             title="Puttu"
             location="A steamed rice cake layered with grated coconut, commonly enjoyed for breakfast."
             />
@@ -99,7 +99,7 @@ function Lakshadweep() {
             locateUrl="https://www.google.com/maps/place/Pitti+Island/@10.8333333,72.0730306,10z/data=!4m10!1m2!2m1!1sPitti+Island!3m6!1s0x3b9e55f406e8927f:0xbbc4dfa1417c64bb!8m2!3d10.8333333!4d72.6333333!15sCgxQaXR0aSBJc2xhbmSSAQZpc2xhbmTgAQA!16s%2Fg%2F11c1pd0yrs?entry=ttu&g_ep=EgoyMDI0MDkzMC4wIKXMDSoASAFQAw%3D%3D"
             />
             <Hover2
-            imageSrc="https://dr7f10k1l6bnm.cloudfront.net/wp-content/uploads/2024/04/minicoy-atoll-resort-min.jpg"
+            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_nP2ZhizahTqVRTImjYPiqWfmuLvj3ebGHw&s"
             title="Minicoy Island"
             locateUrl= "https://www.google.com/maps/place/Minicoy+Island/@8.2953739,73.0276423,14z/data=!3m1!4b1!4m6!3m5!1s0x3b7317843bf8e925:0x995bdf9c37ba2156!8m2!3d8.273962!4d73.049586!16s%2Fm%2F025s2z2?entry=ttu&g_ep=EgoyMDI0MDkzMC4wIKXMDSoASAFQAw%3D%3D"
             />
@@ -112,7 +112,7 @@ function Lakshadweep() {
         <h1 className='sideheadings'>Shopping Destinations</h1>
         <div className='Shopping'>
             <Hover2
-            imageSrc="https://static.wanderon.in/wp-content/uploads/2024/04/shopping-experience-source-sea-water-sports-min.jpg"
+            imageSrc="https://wanderon-images.gumlet.io/blogs/new/2024/04/shopping-experience-source-sea-water-sports-min.jpg"
             title="Minicoy Island Market"
             locateUrl="https://www.google.com/maps/search/Minicoy+Island+Market/@8.2953729,73.0275564,14z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MDkzMC4wIKXMDSoASAFQAw%3D%3D"
             />
@@ -127,7 +127,7 @@ function Lakshadweep() {
             locateUrl="https://www.google.com/maps/search/Kavaratti+Island+Market/@10.5591019,72.6119401,14z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MDkzMC4wIKXMDSoASAFQAw%3D%3D"
             />
             <Hover2
-            imageSrc="https://dr7f10k1l6bnm.cloudfront.net/wp-content/uploads/2024/05/craft-market-min.jpeg"
+            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPlNI-ivq2g1xm_XRMChnJm9g_VPSq_WhB2Q&s"
             title="Kalpeni Island Market"
             locateUrl="https://www.google.com/maps/place/PNP+Super+Market/@10.0720587,73.6445387,17z/data=!3m1!4b1!4m6!3m5!1s0x3b0aaf1b4a5f764b:0xbce9f4f5bc0afaca!8m2!3d10.0720587!4d73.647119!16s%2Fg%2F11kc3f27f7?entry=ttu&g_ep=EgoyMDI0MDkzMC4wIKXMDSoASAFQAw%3D%3D"
             />

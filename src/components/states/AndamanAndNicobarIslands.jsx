@@ -49,7 +49,7 @@ function AndamanAndNicobarIslands()
                 locateUrl='https://www.youtube.com/watch?v=M9whLct0Oag&t=1s'
                 />
                 <Hover1
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmWq0MXMjHjP-ofE9iTlv_LGjKawbyp2O9Ow&s"
+                imageSrc="https://www.jiomart.com/images/product/original/rvurhkukcz/royalvishwa-mekhela-sador-santal-panchi-lungi-parhar-fabric-of-soft-silk-traditional-design-product-images-rvurhkukcz-0-202308200226.jpg?im=Resize=(1000,1000)"
                 title="Lungi and Mekhela"
                 location="Men wear the Lungi, while women don the Sari or Mekhela, reflecting the islands' colorful culture."
                 />
@@ -105,7 +105,7 @@ function AndamanAndNicobarIslands()
                 locateUrl= "https://www.google.com/maps/place/View+Point+for+North+Bay/@11.6980861,92.7331693,16z/data=!4m10!1m2!2m1!1sNorth+Bay+Island!3m6!1s0x3088bf4e725433b3:0xef144d4b628ccbfb!8m2!3d11.6980861!4d92.7426965!15sChBOb3J0aCBCYXkgSXNsYW5kWhIiEG5vcnRoIGJheSBpc2xhbmSSAQtzY2VuaWNfc3BvdJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOQ2J6Wm1ZV3gzUlJBQuABAA!16s%2Fg%2F11l_b8tkcd?entry=ttu&g_ep=EgoyMDI0MDkxOC4xIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://theleaflet.in/wp-content/uploads/2021/02/andaman-and-nicobar-1280.jpg"
+                imageSrc="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/a2/27/62/caption.jpg?w=1200&h=-1&s=1"
                 title="Little Andaman Island"
                 locateUrl="https://www.google.com/maps/place/Little+Andaman/@10.7042876,92.3201211,11z/data=!3m1!4b1!4m6!3m5!1s0x30880734848f58ab:0xd576f786a4b0153f!8m2!3d10.7448873!4d92.4999918!16zL20vMDR2Nzdu?entry=ttu&g_ep=EgoyMDI0MDkxOC4xIKXMDSoASAFQAw%3D%3D"
                 />
@@ -128,7 +128,7 @@ function AndamanAndNicobarIslands()
                 locateUrl="https://www.google.com/maps/place/Cellular+Jail+Light+and+Sound+Show+Seating/@11.6738483,92.7431009,17z/data=!4m10!1m2!2m1!1sCellular+Jail+Souvenir+Shop!3m6!1s0x3088952e2c1b1cdf:0x323afafd6ec03dd6!8m2!3d11.6738483!4d92.7478645!15sChtDZWxsdWxhciBKYWlsIFNvdXZlbmlyIFNob3BaHSIbY2VsbHVsYXIgamFpbCBzb3V2ZW5pciBzaG9wkgELZXZlbnRfdmVudWWaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTklaM0ZtZG1oQlJSQULgAQA!16s%2Fg%2F11hz2g3t7h?entry=ttu&g_ep=EgoyMDI0MDkxOC4xIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://static.wanderon.in/wp-content/uploads/2024/04/shopping-in-havelock-island1-min.jpg"
+                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMxmqUN4WD0v7b3iHhNgNYaASbCHdHhkZyw&s"
                 title="Havelock Island Market"
                 locateUrl="https://www.google.com/maps/place/Swaraj+Dweep/@11.9655742,92.8337438,12z/data=!3m1!4b1!4m6!3m5!1s0x3088d3d85e0fe039:0x25c8aaaa513ef4bf!8m2!3d11.9760503!4d92.9875565!16zL20vMDU5a3dq?entry=ttu&g_ep=EgoyMDI0MDkxOC4xIKXMDSoASAFQAw%3D%3D"
                 />

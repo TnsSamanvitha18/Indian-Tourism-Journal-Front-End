@@ -72,7 +72,7 @@ function Punjab()
                 location="A rich and creamy chicken curry with a buttery tomato-based sauce, often enjoyed with naan or rice."
                 />
                 <Hover1
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfrJZlPl2d7sN9qHBCGLEy4FR9TXpWovsxVA&s"
+                imageSrc="https://th.bing.com/th/id/OIP.WoxZwmJSKI-pCh8dwW6O6AHaFP?w=240&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Sarson da Saag"
                 location="A flavorful spinach dish cooked with mustard greens and spices, typically served with makki di roti (cornbread)."
                 />

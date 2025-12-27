@@ -95,7 +95,7 @@ function App() {
         { path: 'states/andaman-and-nicobar-islands', element: <AndamanAndNicobarIslands /> },
         { path: 'states/chandigarh', element: <Chandigarh /> },
         { path: 'states/dadra-and-nagar-haveli-and-daman-and-diu', element: <DadraAndNagarHaveliAndDamanAndDiu /> },
-        { path: 'states/delhi', element: <TheGovernmentOfNCTOfDelhi /> },
+        { path: 'states/the-government-of-nct-of-delhi', element: <TheGovernmentOfNCTOfDelhi /> },
         { path: 'states/jammu-and-kashmir', element: <JammuKashmir /> },
         { path: 'states/ladakh', element: <Ladakh /> },
         { path: 'states/lakshadweep', element: <Lakshadweep /> },

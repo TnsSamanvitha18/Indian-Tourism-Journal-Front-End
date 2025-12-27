@@ -59,7 +59,7 @@ function Telangana()
                 location="A major festival in Telangana dedicated to the Goddess Mahakali, celebrated with vibrant processions and offerings."
                 />
                 <Hover1
-                imageSrc="https://www.indianarrative.com/wp-content/uploads/2022/07/Darshanam-Mogilaiah1.webp"
+                imageSrc="https://th.bing.com/th/id/OIP.Mkiq5kEwnPoZA2iQuxg5zgHaE8?w=247&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Folk Music"
                 location="Instruments like the dappu and kinnera are used, with songs reflecting the rural life and traditions of Telangana."
                 />
@@ -82,7 +82,7 @@ function Telangana()
                 location="A traditional dish made from finger millet flour, cooked into a dense, savory porridge, commonly served with spicy curries and chutneys."
                 />
                 <Hover1
-                imageSrc="https://www.archanaskitchen.com/images/archanaskitchen/1-Author/sibyl_sunitha/Andhra_Style_Sarva_PindiGine_Pindi_Recipe_Rice_Flour_and_Chana_Dal_Flatbread_Recipe_.jpg"
+                imageSrc="https://th.bing.com/th/id/OIP.WqmrzlierBxHDBNkyDq-LwHaE8?w=279&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Sarva Pindi"
                 location="A savory pancake made from rice flour and spices, popular as a snack or breakfast item."
                 /> 

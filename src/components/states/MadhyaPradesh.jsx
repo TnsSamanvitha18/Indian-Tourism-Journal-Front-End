@@ -58,7 +58,7 @@ function MadhyaPradesh() {
             location="A week-long festival celebrating classical Indian dances against the backdrop of the Khajuraho Temples."
             />
             <Hover1
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQje6esWcy5lVGAD9fErmXZS0HnoIgDqMwyA&s"
+            imageSrc="https://theindiantribal.com/wp-content/uploads/2021/11/jharkhand-tribal-dance.jpg"
             title="Tribal Folk Music"
             location="Uses instruments like dholak, bansuri, and mandar, blending traditional tunes with nature themes."
             />
@@ -127,7 +127,7 @@ function MadhyaPradesh() {
             locateUrl="https://www.google.com/maps/place/DB+City,+Thatipur,+Gwalior,+Madhya+Pradesh/@23.2326928,77.4275912,17z/data=!4m10!1m2!2m1!1sDB+City+Mall!3m6!1s0x3976c3ef09b505db:0x2888287fb8743e67!8m2!3d26.2028921!4d78.215215!15sCgxEQiBDaXR5IE1hbGxaDiIMZGIgY2l0eSBtYWxskgEPc2hvcHBpbmdfY2VudGVy4AEA!16s%2Fg%2F1hfbwd4_l?entry=ttu&g_ep=EgoyMDI0MDkyOS4wIKXMDSoASAFQAw%3D%3D"
             />
             <Hover2
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXocIVztD79EOjhdfc7OCHK0lh7JN-zcgb8A&s"
+            imageSrc="https://static.langimg.com/nbt/thumb/110927451/market.jpg?imgsize=387998&width=1600&height=900&resizemode=75"
             title="Rajwada Market"
             locateUrl="https://www.google.com/maps/place/Rajwada+shopping+area/@22.7179453,74.6356922,9z/data=!4m10!1m2!2m1!1sRajwada+Market!3m6!1s0x3962fd5861bbf303:0xe865457571b9f5cd!8m2!3d22.7179453!4d75.8551746!15sCg5SYWp3YWRhIE1hcmtldFoQIg5yYWp3YWRhIG1hcmtldJIBDWdyb2Nlcnlfc3RvcmWaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUkNhUzFxUnpWUlJSQULgAQA!16s%2Fg%2F11m396vyv1?entry=ttu&g_ep=EgoyMDI0MDkyOS4wIKXMDSoASAFQAw%3D%3D"
             />

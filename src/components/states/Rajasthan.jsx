@@ -118,7 +118,7 @@ function Rajasthan()
                 locateUrl="https://www.google.com/maps/place/Johri+Bazar,+Gangori+Bazar,+Pink+City,+Jaipur,+Rajasthan+302007/@26.9200347,75.8245467,17z/data=!3m1!4b1!4m6!3m5!1s0x396db14fd3b5b6b9:0xcb79c4a8a3491334!8m2!3d26.921113!4d75.8278618!16s%2Fg%2F1pzsltvk2?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://static.wanderon.in/wp-content/uploads/2024/05/bapu-bazar.jpg"
+                imageSrc="https://im.whatshot.in/img/2022/Apr/og-jaipur-1650633466.jpg?wm=1&w=1200&h=630&cc=1"
                 title="Bapu Bazaar"
                 locateUrl="https://www.google.com/search?q=Bapu+Bazaar&sca_esv=de788ad3f268e4d9&sca_upv=1&hl=en&biw=1707&bih=940&udm=2&sxsrf=ADLYWIKbRCXXcXClWr9pVlzE3CORSF4ifA%3A1725282404508&ei=ZLjVZubgHvKX4-EP44GDmA4&ved=0ahUKEwjmou7mqaSIAxXyyzgGHePAAOMQ4dUDCBE&uact=5&oq=Bapu+Bazaar&gs_lp=Egxnd3Mtd2l6LXNlcnAiC0JhcHUgQmF6YWFyMgcQABiABBgKMgoQABiABBixAxgKMgUQABiABDIHEAAYgAQYCjIFEAAYgAQyBxAAGIAEGAoyBxAAGIAEGAoyBRAAGIAEMgcQABiABBgKMgcQABiABBgKSJoDUOcBWOcBcAF4AJABAJgBgQGgAYEBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKuAagCCsICBxAjGCcY6gKYAx2SBwMxLjGgB7oH&sclient=gws-wiz-serp"
                 />

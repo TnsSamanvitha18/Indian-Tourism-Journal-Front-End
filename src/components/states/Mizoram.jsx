@@ -54,7 +54,7 @@ function Mizoram()
                 location="Women wear 'Puan' and men wear 'Kawt'."
                 />
                 <Hover1
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcTE0ltUiJrqTiQ945iUOmsz_7szBprN-6Q&s"
+                imageSrc="https://static.toiimg.com/photo/msid-68218886,width-96,height-65.cms"
                 title="Chapchar Kut"
                 location="Spring festival with dancing and feasting."
                 />
@@ -105,7 +105,7 @@ function Mizoram()
                 locateUrl= "https://www.google.com/maps/place/Dampa+Tiger+Reserve+%26+Sanctuary/@23.5034329,92.4153922,17z/data=!3m1!4b1!4m6!3m5!1s0x375279010251cb95:0x10b31efc9f63e9b!8m2!3d23.5034329!4d92.4179725!16s%2Fm%2F02qc_zr?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR89YJIh74onEVyND5gSdOSo9vXkaeuWc9Ibg&s"
+                imageSrc="https://th.bing.com/th/id/OIP.Cyd_7gRMgMcWBS48yPzqBwHaE5?w=260&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Phawngpui National Park"
                 locateUrl="https://www.google.com/maps/place/Phawngpui+National+Park,+Mizoram+796810/@22.654558,92.9930868,13z/data=!3m1!4b1!4m6!3m5!1s0x374d2b96f406dc33:0x98eadf0ccc63fb17!8m2!3d22.6510013!4d93.0275802!16s%2Fm%2F0w3222n?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

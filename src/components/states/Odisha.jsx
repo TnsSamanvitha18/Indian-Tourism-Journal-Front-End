@@ -33,7 +33,7 @@ function Odisha()
                 locateUrl="https://www.google.com/maps/place/Shree+Mukteswara+Temple,+Bhubaneswar/@20.2427055,85.8378696,17z/data=!3m1!4b1!4m6!3m5!1s0x3a19a7b6ce55018b:0x99a370245cc19c9d!8m2!3d20.2427055!4d85.8404499!16zL20vMGdfZnNs?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1_riAhEHx9GtvhLhTkND8ONiOdG-nh2ERgg&s"
+                imageSrc="https://th.bing.com/th/id/OIP.QTMgjbni1cU3lIYu9cNtnQHaFj?w=224&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Tara Tarini Temple"
                 location="Raipur"
                 bookUrl="https://www.trivago.in/en-IN/lm/hotels-raipur-india?search=200-64963;dr-20240907-20240908"
@@ -128,7 +128,7 @@ function Odisha()
                 locateUrl="https://www.google.com/maps/search/Bhubaneswar+Handloom+Market/@20.4642943,85.7066765,11z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHwt3nfVr9L1G_kIodkI2dmaRnWpRYidnftw&s"
+                imageSrc="https://th.bing.com/th/id/OIP.6SS_TIVhmYI4SckphHd-xgHaE8?w=264&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Puri Beach Market"
                 locateUrl="https://www.google.com/maps/search/Puri+Beach+Market/@19.7940794,85.8199196,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

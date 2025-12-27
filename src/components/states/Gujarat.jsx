@@ -48,7 +48,7 @@ function Gujarat() {
             locateUrl='https://www.youtube.com/watch?v=HQQXY-LMM4M'
             />
             <Hover1
-            imageSrc="https://stylecaret.com/blog/wp-content/uploads/2023/07/traditional-and-ethnic-wear-of-Gujarati.png"
+            imageSrc="https://5.imimg.com/data5/SELLER/Default/2024/9/449997599/LZ/CT/OE/15408429/2444-1-500x500.jpg"
             title="Chaniya Cholis and Dhoti"
             location="Women wear colorful Chaniya Cholis and men wear Kediyu and Dhoti during festivals."
             />

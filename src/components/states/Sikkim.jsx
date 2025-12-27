@@ -43,7 +43,7 @@ function Sikkim()
             <h1 className='sideheadings'>Culture and Tradition</h1>
             <div className='CultureTradition'>
                 <Hover3
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKbBqVAIGwAqZjofXxvXlVL3kQWW_Up5ZGXA&s"
+                imageSrc="https://th.bing.com/th/id/OIP.VsqxrgGbuyiSJUjc_XQBxwHaE8?w=275&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Cham Dance"
                 location="A Tibetan Buddhist dance with masked costumes, performed during festivals to drive away evil spirits."
                 locateUrl='https://www.youtube.com/watch?v=GOKMp1BdnNo'

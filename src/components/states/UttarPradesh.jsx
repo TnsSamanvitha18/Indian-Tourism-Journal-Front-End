@@ -49,7 +49,7 @@ function UttarPradesh()
                 locateUrl='https://www.youtube.com/watch?v=UBYqv21c0Yk&t=2s'
                 />
                 <Hover1
-                imageSrc="https://b1663402.smushcdn.com/1663402/wp-content/uploads/2020/03/u24-2.jpg?lossy=2&strip=1&webp=1"
+                imageSrc="https://th.bing.com/th/id/OIP.Nn4canZawgwMvRBE8HZ-gAHaOK?w=180&h=345&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Sarees and Sherwanis"
                 location="Women wear sarees or salwar kameez, while men don dhotis or kurtas, often with jackets or sherwanis."
                 />
@@ -128,7 +128,7 @@ function UttarPradesh()
                 locateUrl="https://www.google.com/maps/place/Sahara+Ganj+Mall,+Lucknow/@26.8551675,80.9436779,17z/data=!3m2!4b1!5s0x399bfd0bb3871f29:0xc69c2db5b7f6042f!4m6!3m5!1s0x399bfd09f2c43d8f:0x855509b5af66b6a9!8m2!3d26.8551675!4d80.9462582!16s%2Fg%2F1tdh6v_3?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://www.walk2mall.com/wp-content/uploads/2017/09/TDI-Mall-Agra-UP.jpg"
+                imageSrc="https://th.bing.com/th/id/OIP.zv7CrKpzFHrpTKijbpdBgAHaFJ?w=234&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="TDI Mall"
                 locateUrl="https://www.google.com/maps/place/TDI+Mall/@28.9442099,76.0994095,8z/data=!3m1!5s0x390d03f68fe0242b:0xf3e03345f04cfa05!4m10!1m2!2m1!1sTDI+Mall!3m6!1s0x390d037230e1f379:0x8d225a5d29c1fc43!8m2!3d28.6508395!4d77.1206205!15sCghUREkgTWFsbFoKIgh0ZGkgbWFsbJIBD3Nob3BwaW5nX2NlbnRlcuABAA!16s%2Fg%2F1jkxtzg1_?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

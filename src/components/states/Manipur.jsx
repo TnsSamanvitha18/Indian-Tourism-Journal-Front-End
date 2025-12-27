@@ -11,7 +11,7 @@ function Manipur() {
         <h1 className='sideheadings'>Places To Visit</h1>
         <div className='Places'>
             <Hover
-            imageSrc="https://ifp-bucket.s3.amazonaws.com/feature_image/Tharon_Cave_Explore_the_less_exploredTharon_Cave_Explore_the_less_explored_LpTZ9of.jpg"
+            imageSrc="https://www.holidify.com/images/cmsuploads/compressed/2018031362-nn66f04agcyvmlfm0uvlsguc0dnogbivolw8bywj2i_20190415121910.jpg"
             title="Tharon Cave"
             location="Tamenglong"
             bookUrl="https://www.trivago.in/en-IN/lm/hotel-apollo-inn-tamenglong-imphal?search=100-9076304;dr-20241008-20241009"
@@ -66,7 +66,7 @@ function Manipur() {
         <h1 className='sideheadings'>Cuisine</h1>
         <div className='Cuisine'>
             <Hover1
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNnMfcf4LuX5RmX025Nk2mc6CxWGShZWNIWw&s"
+            imageSrc="https://www.billyrecipes.com/wp-content/uploads/2024/09/eromba-1-1024x683.webp"
             title="Eromba"
             location="A spicy mash of boiled vegetables and fermented fish, seasoned with chilies and aromatic herbs."
             />
@@ -89,7 +89,7 @@ function Manipur() {
         <h1 className='sideheadings'>Wild Life and Nature</h1>
         <div className='WildLife'>
             <Hover2
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSabiUESt4wkYQCQWDdbyNi7OcAEvBFQVeI0A&s"
+            imageSrc="https://th.bing.com/th/id/OIP.P-U0aWEJegytOtIfXD0L2wHaD5?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
             title="Keibul Lamjao National Park"
             locateUrl ="https://www.google.com/maps/place/Keibul+Lamjao+National+Park/@24.4587981,93.7835738,14z/data=!4m10!1m2!2m1!1sKeibul+Lamjao+National+Park!3m6!1s0x37494b3456b0038d:0xd92d2f94be4d2136!8m2!3d24.478798!4d93.8395226!15sChtLZWlidWwgTGFtamFvIE5hdGlvbmFsIFBhcmtaHSIba2VpYnVsIGxhbWphbyBuYXRpb25hbCBwYXJrkgENbmF0aW9uYWxfcGFya-ABAA!16zL20vMDM2Y2x2?entry=ttu&g_ep=EgoyMDI0MDkyOS4wIKXMDSoASAFQAw%3D%3D"
             />

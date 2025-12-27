@@ -128,7 +128,7 @@ function Tripura()
                 locateUrl="https://www.google.com/maps/place/ML+Plaza/@23.8283308,91.2761978,17z/data=!3m1!4b1!4m6!3m5!1s0x3753f46d5afeff49:0x85779d784cfe2930!8m2!3d23.8283308!4d91.2787781!16s%2Fg%2F1pwfbd4jc?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://lh5.googleusercontent.com/p/AF1QipPh9JSbWFua-LeOA9KzisvsD4zl0RElQqbC9VR3=w500-h500-k-no"
+                imageSrc="https://th.bing.com/th/id/OIP.suh3p8aDid0wJF3LXkMqxAAAAA?w=205&h=159&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
                 title="Metro Baazar"
                 locateUrl="https://www.google.com/maps/place/Metro+Baazar/@23.8283307,91.2761871,17z/data=!4m10!1m2!2m1!1sMaharani+Shopping+Complex+(Agartala)!3m6!1s0x3753f40d4738dfcd:0x7bc27b3ef28574ce!8m2!3d23.8304366!4d91.2805784!15sCiRNYWhhcmFuaSBTaG9wcGluZyBDb21wbGV4IChBZ2FydGFsYSlaJCIibWFoYXJhbmkgc2hvcHBpbmcgY29tcGxleCBhZ2FydGFsYZIBD3Nob3BwaW5nX2NlbnRlcpoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSaGQwcFBkSFpCUlJBQuABAA!16s%2Fg%2F124yb9sct?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

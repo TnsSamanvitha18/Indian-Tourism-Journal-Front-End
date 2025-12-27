@@ -48,7 +48,7 @@ function Goa() {
             locateUrl='https://www.youtube.com/watch?v=hI_vjZOv5tE'
             />
             <Hover1
-            imageSrc="https://pm1.aminoapps.com/6422/3479eba0e348b09d89bb930302328af036cec097_hq.jpg"
+            imageSrc="https://cdn0.weddingwire.in/article/7647/3_2/960/jpg/127467-1-main-pic-nauvari-saree.jpeg"
             title="Sarees and Koli"
             location="Women wear Sarees with bright colors and men don Koli shirts and half pants, reflecting Goan coastal culture."
             />
@@ -66,7 +66,7 @@ function Goa() {
         <h1 className='sideheadings'>Cuisine</h1>
         <div className='Cuisine'>
             <Hover1
-            imageSrc="https://media-cdn.tripadvisor.com/media/photo-s/16/8d/f2/72/the-welcome-fish-curry.jpg"
+            imageSrc="https://b.zmtcdn.com/data/pictures/chains/3/19988483/fef0bfeecb3ffe5bd40b08c36c9b06fa.jpg"
             title="Fish Curry Rice"
             location="A staple dish made with fresh fish and a tangy coconut-based curry."
             />

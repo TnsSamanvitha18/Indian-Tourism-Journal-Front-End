@@ -135,7 +135,7 @@ function Karnataka() {
         <h1 className='sideheadings'>Historical Significance</h1>
         <div className='Historical'>
             <Hover1
-            imageSrc="https://beyonder.travel/wp-content/uploads/2020/05/Stone-Chariot-Vittala-Temple-Hampi.jpg"
+            imageSrc="https://assets-news.housing.com/news/wp-content/uploads/2022/08/31020547/places-to-visit-in-hampi-FEATURE-compressed.jpg"
             title="Hampi"
             location="The ruins of Hampi, a UNESCO World Heritage site, showcase the grandeur of the Vijayanagara Empire."
             />

@@ -82,7 +82,7 @@ function Meghalaya()
                 location="A traditional salad made from minced pork, onions, and chili."
                 />
                 <Hover1
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ3wTZNxtH0UrOB9dma2AQCMIc6nCStMHojg&s"
+                imageSrc="https://curtaincalladventures.com/wp-content/uploads/2022/04/pumaloi-steamed-rice-cakes.jpg"
                 title="Pumaloi"
                 location="Steamed rice flour cakes, a staple in Khasi households."
                 />
@@ -90,7 +90,7 @@ function Meghalaya()
             <h1 className='sideheadings'>Wild Life and Nature</h1>
             <div className='WildLife'>
                 <Hover2
-                imageSrc="https://www.meghalayatourism.in/wp-content/uploads/2021/09/the-land-of-perpetual-winds-balpakram-national-park-experience1-600x400.jpg"
+                imageSrc="https://www.team-bhp.com/forum/attachments/travelogues/2369280d1666018728-offroad-drive-land-eternal-winds-balpakram-national-park-meghalaya-20221008_074201.jpg"
                 title="Balpakram National Park"
                 locateUrl = "https://www.google.com/maps/place/Balpakram+National+Park/@25.2626037,90.8618199,17z/data=!3m1!4b1!4m6!3m5!1s0x375713617099c511:0x91168f0c0c7494c1!8m2!3d25.2626037!4d90.8644002!16zL20vMDhfdzNo?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

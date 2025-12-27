@@ -53,7 +53,7 @@ function Maharashtra() {
             location="Men traditionally wear dhotis and turbans, while women wear the 'Nauvari' saree, draped in a style resembling a trouser."
             />
             <Hover1
-            imageSrc="https://www.drikpanchang.com/images/events/ganesh-chaturthi/xganesha_chaturthi_puja.jpg.pagespeed.ic.s_eCtxN3Ta.jpg"
+            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaXaN1ZHOfcre_QNZyVKTvG-nLeLKB64fQuQ&s"
             title="Ganesh Chaturthi"
             location="The most celebrated festival in Maharashtra, dedicated to Lord Ganesha with grand processions and decorations."
             />

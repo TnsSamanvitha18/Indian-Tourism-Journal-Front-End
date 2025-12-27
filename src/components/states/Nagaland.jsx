@@ -118,7 +118,7 @@ function Nagaland()
                 locateUrl="https://www.google.com/maps/search/kohima+market/@25.5553395,93.9826955,12z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />
                 <Hover2
-                imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5O1ctfbpS-Vup1-3UuUzLxsXhNib_vtUgYw&s"
+                imageSrc="https://i0.wp.com/nenow.in/wp-content/uploads/2019/12/Dimapur-market.jpg?fit=1030%2C579&ssl=1"
                 title="Dimapur Haat"
                 locateUrl="https://www.google.com/maps/place/Urban+Haat/@25.9061112,93.7426716,17z/data=!3m1!4b1!4m6!3m5!1s0x37460a0716355813:0x72787b511b73cf57!8m2!3d25.9061112!4d93.7452519!16s%2Fg%2F11c5t179ps?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D"
                 />

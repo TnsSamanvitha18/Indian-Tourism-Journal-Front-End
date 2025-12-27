@@ -73,3 +73,22 @@
   margin-right: 20px;
   justify-content: space-around;
 }
+
+
+.flip-card-back {
+  position: relative;
+}
+
+.fa-heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 28px;
+  cursor: pointer;
+  color: red;
+  transition: transform 0.2s ease;
+}
+
+.fa-heart:hover {
+  transform: scale(1.1);
+}

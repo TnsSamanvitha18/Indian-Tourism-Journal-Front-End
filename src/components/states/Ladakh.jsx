@@ -42,7 +42,7 @@ function Ladakh() {
         <h1 className='sideheadings'>Culture and Tradition</h1>
         <div className='CultureTradition'>
             <Hover3
-            imageSrc="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxr67p_cRP_fDmhUV733e15bQSvGhmkvskEg&s"
+            imageSrc="https://tse4.mm.bing.net/th/id/OIP.lU5gvpFlGxwokqqW-iZQqgHaFq?rs=1&pid=ImgDetMain&o=7&rm=3"
             title="Shondol"
             location="Ladakh is known for its vibrant traditional dances like Shondol, performed during festivals."
             locateUrl='https://www.youtube.com/watch?v=lIoT5IapELI'
